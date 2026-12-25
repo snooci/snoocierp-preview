@@ -1,0 +1,299 @@
+/* Technical page, design.html. Builds on site.css and provider-next.css. */
+.provider { --tech-wide: min(1292px,100% - 2 * var(--gutter)); --tech-mid: min(1100px,100% - 2 * var(--gutter)) }
+.tech-act { padding-block: clamp(60px,7vw,104px) }
+.provider #glance { padding-bottom: clamp(48px,5vw,76px) }
+.provider :is(section[id],#correction,#roles,#events,#talk,#talk-h) { scroll-margin-top: 7rem }
+.provider #events { outline-offset: 6px }
+.tech-note { width: var(--tech-mid); max-width: 76ch; margin: 1.5rem auto 0; text-align: center; text-wrap: pretty; font-size: .9375rem; line-height: 1.5; color: var(--c-ink-2) }
+.s-ink .tech-note { color: var(--c-on-dark-2) }
+.tech-key { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.75rem; margin-top: 1.5rem; padding: 0; list-style: none; font-size: .9375rem }
+.tech-key .tech-chip { margin-right: .5rem }
+.tech-chip {
+  display: inline-block; padding: .2rem .7rem; border-radius: 999px; white-space: nowrap;
+  font-weight: 600; font-size: .875rem; background: #eceae4; color: var(--c-ink);
+}
+.tech-yes { background: #e1f3eb; color: var(--pr-green) }
+.tech-no { background: #fbe9e4; color: #8f2410 }
+.tech-part { background: #fdecd2; color: #6d3a00 }
+
+/* Section bar, under the site header at its three heights. */
+.tech-nav { position: sticky; top: 65px; z-index: 5; background: var(--c-paper); border-block: 1px solid var(--c-line) }
+@media (min-width: 1024px) { .tech-nav { top: 105px } }
+@media (min-width: 1280px) { .tech-nav { top: 81px } }
+.tech-nav div { position: relative; display: flex; gap: clamp(1rem,1.9vw,2.1rem); width: min(1292px,100%); margin-inline: auto; padding-inline: var(--gutter); overflow-x: auto; scrollbar-width: none; justify-content: safe center }
+.tech-nav a { flex: none; display: inline-flex; align-items: center; min-height: 46px; font: var(--t-ui); font-size: .9375rem; color: var(--c-ink-2); text-decoration: none; border-block: 2px solid transparent }
+.tech-nav a:hover { color: var(--c-ink) }
+.tech-nav a[aria-current] { color: var(--c-ink); font-weight: 600; border-bottom-color: var(--c-orange) }
+
+.tech-what { max-width: 62ch; margin: 1.1rem auto 0; line-height: 1.5; color: var(--c-ink-2); text-wrap: balance }
+figcaption .tech-chip { margin-left: .6rem }
+.tech-split .pr-tools > div { display: none }
+.provider .pr-tools > .tech-chip { flex: none; display: inline-block }
+.tech-split .pr-tools > .tech-where { margin-left: auto }
+
+.tech-quick { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.3rem; margin-top: .6rem }
+.tech-quick a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; font-weight: 600; font-size: .9375rem; color: #814011; text-underline-offset: .22em }
+.tech-quick + .tech-key { margin-top: .6rem }
+@media (max-width: 480px) { .tech-quick { column-gap: .85rem } }
+.tech-example { margin: .65rem 0 0; font-size: 1rem; line-height: 1.5 }
+.provider .tech-old { display: block; position: absolute; width: 0; height: 0; scroll-margin-top: 12rem }
+.tech-nav a:focus-visible { outline: 3px solid #73390a; outline-offset: -4px }
+.tech-stage figcaption a { color: inherit }
+
+/* Folds */
+.tech-fold, .tech-more-log { width: var(--tech-mid); margin: 1.75rem auto 0; border-block: 1px solid var(--c-line) }
+.s-ink .tech-fold { border-color: #ffffff2e }
+:is(.tech-fold,.tech-more-log) > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 60px; font: var(--t-ui); cursor: pointer; list-style: none }
+:is(.tech-fold,.tech-more-log) > summary::-webkit-details-marker { display: none }
+:is(.tech-fold,.tech-more-log) > summary::after { content: "+"; font: 300 1.75rem/1 var(--f-sans,Inter,sans-serif) }
+:is(.tech-fold,.tech-more-log)[open] > summary::after { content: "–" }
+.tech-fold-in, #events { padding-bottom: 1.75rem; container: provider-table / inline-size }
+.tech-fold-in > p, #events > p { max-width: 82ch; line-height: 1.5; color: var(--c-ink-2); margin-top: 1rem }
+.tech-log-figure { margin-top: 1.25rem }
+.tech-log-figure .pr-sheet { border-radius: 14px }
+
+/* Act 1 */
+.tech-three { width: var(--tech-mid); margin: clamp(2.25rem,4vw,3.5rem) auto 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem clamp(1.5rem,4vw,4rem) }
+.tech-three h3 { font: 400 clamp(1.625rem,2.2vw,2rem)/1.15 var(--f-serif); letter-spacing: -.025em }
+.tech-three p { margin-top: .5rem; color: var(--c-ink-2); line-height: 1.5 }
+
+/* Act 2: two logins, one person, one refusal. */
+.tech-refusal .t-lead { color: var(--c-on-dark-2) }
+.tech-duel { width: var(--tech-wide); margin: clamp(2.25rem,4.5vw,4rem) auto 0; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.7fr); gap: clamp(1rem,2vw,1.75rem) }
+.tech-logins { list-style: none; padding: 0; display: grid; gap: clamp(1rem,2vw,1.75rem) }
+.tech-logins li { display: flex; gap: 1.1rem; align-items: center; padding: clamp(1.1rem,2.2vw,2rem); border-radius: 1.25rem; background: #24282c }
+.tech-duel small { display: block; font-size: .9375rem }
+.tech-logins small, .tech-logins p { color: var(--c-on-dark-2) }
+.tech-logins b { font: 400 1.875rem/1.25 var(--f-serif); letter-spacing: -.02em }
+.tech-mark { flex: none; width: 3.75rem; height: 3.75rem; border-radius: 50%; display: grid; place-items: center; background: var(--c-ink); color: #fff; font-weight: 600; font-size: 1.125rem }
+.tech-logins .tech-mark { background: #fff; color: var(--c-ink) }
+.tech-stop { display: flex; flex-direction: column; justify-content: center; padding: clamp(1.5rem,4vw,4rem); border-radius: 1.25rem; background: #fbe4dc; color: #5c1407 }
+.tech-stop b { font: 400 clamp(2.25rem,5.4vw,4.75rem)/1.02 var(--f-serif); letter-spacing: -.035em; margin-block: .75rem 1.1rem; text-wrap: balance }
+.tech-stop p { font-size: clamp(1.0625rem,1.4vw,1.25rem) }
+.tech-also { width: var(--tech-wide); margin: clamp(1.75rem,3vw,2.75rem) auto 0; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1.5rem clamp(1.25rem,2.4vw,2.25rem) }
+.tech-also div { border-top: 1px solid #ffffff3d; padding-top: 1rem }
+.tech-also dt { font-weight: 600 }
+.tech-also dd { margin-top: .35rem; color: #ffb79f }
+
+/* Act 3: application window with a list of records. */
+.pr-stage.tech-stage { padding-bottom: 0 }
+.pr-stage.tech-stage:not(:has(figcaption)) { padding-bottom: clamp(28px,4.2vw,56px) }
+.tech-whole { border-radius: 14px }
+.tech-app { display: grid; grid-template-columns: 14.5rem minmax(0,1fr) }
+.tech-side { border-right: 1px solid var(--c-line); padding: 1.75rem 1rem; background: #fcfbf8; border-radius: 0 0 0 14px }
+.tech-side p { font-weight: 600; padding: 0 .75rem .75rem }
+.tech-side ul { list-style: none; padding: 0; display: grid; gap: .25rem }
+.tech-side li { padding: .7rem .75rem; border-radius: .6rem }
+.tech-side li span { display: block; font-size: .875rem; color: var(--c-ink-2) }
+.tech-side b { font-weight: 600 }
+.tech-side .tech-on { background: var(--pr-hint); box-shadow: inset 3px 0 var(--c-orange) }
+.tech-head { display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap }
+.tech-head p { margin-top: .35rem; color: var(--c-ink-2) }
+.tech-acts { margin-left: auto; display: flex; gap: .5rem; font-weight: 600; font-size: .875rem }
+.tech-acts span { border: 1px solid #cfcbc1; border-radius: .6rem; padding: .55rem .9rem }
+.tech-acts .tech-now { background: var(--c-ink); border-color: var(--c-ink); color: #fff }
+.tech-flag { margin-top: 1.25rem; padding: 1rem 1.25rem; border-radius: .75rem; background: var(--pr-hint); box-shadow: inset 3px 0 var(--c-orange) }
+.pr-pad > p.tech-flag { max-width: none; color: var(--c-ink) }
+.tech-hist { margin-top: 1.25rem; padding: 1.25rem 1.5rem; border-radius: .875rem; background: var(--c-paper) }
+.tech-hist h4 { font-weight: 600; margin-bottom: .9rem }
+.tech-hist dl { display: grid; grid-template-columns: .8fr 1fr 1.5fr 1.3fr; gap: 1rem 1.5rem }
+.tech-hist dt { font-size: .875rem; color: var(--c-ink-2) }
+.tech-hist dd { font-weight: 600; margin-top: .2rem }
+
+/* Words beside a screen */
+.tech-split { width: var(--tech-wide); margin-inline: auto; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: clamp(2rem,6vw,6rem); align-items: center }
+.tech-split .pr-title { width: auto; margin: 0; text-align: left }
+.tech-split .pr-title > * { margin-inline: 0 }
+.tech-split .pr-title h2 { font-size: clamp(2.5rem,4.6vw,4.25rem) }
+.tech-flip .pr-title { order: 2 }
+.tech-asks { list-style: none; padding: 0; margin-top: 1.25rem }
+.tech-asks li { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .15rem 1rem; align-items: center; padding: 1.05rem 0; border-bottom: 1px solid #e3e1dc }
+.tech-asks li:first-child { padding-top: 0 }
+.tech-asks li:last-child { border: 0; padding-bottom: 0 }
+.tech-asks b { font-weight: 600; font-size: 1.0625rem }
+.tech-asks span:not(.tech-chip) { grid-row: 2; font-size: .875rem; color: var(--c-ink-2) }
+.tech-asks .tech-chip { grid-column: 2; grid-row: 1 / span 2 }
+
+/* Act 4: four tools on one line, Compliance beside them all, standing on the shared record. */
+.tech-map { width: var(--tech-wide); margin: clamp(2.25rem,4.5vw,4rem) auto 0 }
+.tech-map ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); grid-template-rows: auto auto auto auto auto; column-gap: clamp(1.5rem,3vw,3rem); position: relative }
+.tech-map ol::before { content: ""; position: absolute; left: .5rem; right: 0; top: .5rem; height: 3px; background: var(--c-orange) }
+.tech-map ol::after { content: "Paid"; position: absolute; right: 0; top: -.5rem; line-height: 1.5; padding: .2rem .8rem; border-radius: 999px; background: var(--c-orange); color: var(--c-ink); font-weight: 600; font-size: .9375rem }
+.tech-map li { position: relative; display: grid; grid-row: 1 / -1; grid-template-rows: subgrid; padding: 2.1rem 0 1.9rem }
+.tech-map li::before { content: ""; position: absolute; left: 0; top: 0; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--c-paper); border: 4px solid var(--c-orange) }
+.tech-map .tech-lead-step::before { background: var(--c-orange) }
+.tech-map h3 { font: 400 clamp(1.625rem,2.4vw,2.25rem)/1.15 var(--f-serif); letter-spacing: -.025em }
+.tech-map .tech-rec { font-weight: 600; margin-top: .4rem; line-height: 1.4 }
+.tech-map ol dl { display: grid; grid-row: span 3; grid-template-rows: subgrid; line-height: 1.42 }
+.tech-map ol dl div { padding-top: .9rem }
+.tech-map :is(ol,.tech-along) dt { font-size: .875rem; color: var(--c-ink-2) }
+.tech-map .tech-back { color: #833600 }
+.tech-map .tech-back dt { color: inherit !important }
+.tech-along { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1.9fr); column-gap: clamp(1.5rem,3vw,3rem); align-items: center; border: 1px solid #e0dcd2; border-radius: 1.25rem; background: #fff; padding: clamp(1.25rem,2.4vw,2rem) clamp(1.25rem,2.6vw,2.4rem); margin-bottom: 1rem }
+.tech-along > p { grid-row: 2; margin-top: .4rem; color: var(--c-ink-2); line-height: 1.45 }
+.tech-along dl { grid-column: 2; grid-row: 1 / span 2; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem 1.5rem; line-height: 1.42 }
+.tech-spine { display: grid; grid-template-columns: 1fr 4fr; align-items: center; gap: 1.5rem; background: var(--c-ink); color: #fff; border-radius: 1.25rem; padding: clamp(1.25rem,2.4vw,2.1rem) clamp(1.25rem,2.6vw,2.4rem) }
+.tech-spine small, .tech-spine dt { display: block; font-size: .875rem; color: var(--c-on-dark-2) }
+.tech-spine b { font: 400 1.75rem/1.25 var(--f-serif); letter-spacing: -.02em; white-space: nowrap }
+.tech-spine dl { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem }
+.tech-spine dd { font-weight: 600; margin-top: .2rem }
+.tech-sub { width: var(--tech-mid); margin: clamp(3.5rem,6vw,5.5rem) auto 0; text-align: center }
+.tech-sub h3 { font: 400 clamp(2rem,3.6vw,3.25rem)/1.08 var(--f-serif); letter-spacing: -.035em }
+.tech-sub p { max-width: 48ch; margin: 1rem auto 0; font-size: 1.125rem; line-height: 1.45; color: var(--c-ink-2); text-wrap: balance }
+
+/* Act 5 */
+.tech-todo { list-style: none; padding: 0; margin-top: 1.25rem }
+.tech-todo li { display: grid; grid-template-columns: minmax(0,1fr) 10rem 6.5rem 6.5rem; gap: 1rem; align-items: center; padding: 1rem .9rem; border-bottom: 1px solid #e3e1dc }
+.tech-todo li:last-child { border: 0 }
+.tech-todo b { font-weight: 600; display: block; font-size: 1.0625rem }
+.tech-todo div span, .tech-todo li > span:not(.tech-chip) { color: var(--c-ink-2) }
+.tech-todo .tech-chip { justify-self: start }
+.tech-todo small { font-size: .875rem; font-weight: 600; color: var(--c-orange-text) }
+.tech-todo .tech-open { background: var(--pr-hint); box-shadow: inset 3px 0 var(--c-orange); border-radius: .6rem }
+.tech-export { padding: 1.35rem 1.5rem 1.5rem; border-radius: .875rem; background: var(--c-paper) }
+.tech-export dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem 1.5rem; margin-block: 1.1rem 1.4rem }
+.tech-export dt { font-size: .875rem; color: var(--c-ink-2) }
+.tech-export dd { font-weight: 600; margin-top: .2rem }
+.tech-press { display: inline-block; border-radius: .6rem; padding: .65rem 1.15rem; background: var(--c-ink); color: #fff; font-weight: 600; font-size: .9375rem }
+#connections .pr-pad h4 { font-weight: 600; margin: 1.6rem 0 .25rem }
+.tech-own { list-style: none; padding: 0 }
+.tech-own li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; padding: .75rem 0; border-bottom: 1px solid #e3e1dc }
+.tech-own li:last-child { border: 0; padding-bottom: 0 }
+.tech-own b { font-weight: 600 }
+.tech-own span { color: var(--c-ink-2) }
+/* The real workbook, drawn as Excel shows it. */
+.tech-book { background: #fff; border: 1px solid #cfcfcb; border-radius: 10px; overflow: hidden; box-shadow: 0 24px 60px -30px #16181a59 }
+.tech-file { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .75rem 1rem; background: #1d6b41; color: #fff }
+.tech-file b { font-weight: 600; overflow-wrap: anywhere }
+.tech-trace :is(td,th) { border: 1px solid #dcdcd8; padding: .8rem .85rem; vertical-align: top }
+.tech-trace thead th { background: #e4efe8; color: #14492c }
+.tech-table.tech-trace tbody th { width: 17% }
+.tech-trace td:nth-child(3) { width: 21% }
+.tech-trace td:nth-child(5) { width: 20% }
+.tech-row { display: inline-block; min-width: 2.5rem; margin-right: .5rem; font-weight: 400; font-size: .875rem; color: var(--c-ink-2) }
+.tech-tabs { display: flex; gap: .25rem; padding: 0 .75rem; background: #efefec; font-size: .875rem; overflow: hidden; white-space: nowrap }
+.tech-tabs span { padding: .6rem .8rem; color: var(--c-ink-2) }
+.tech-tabs .tech-now { background: #fff; color: #14492c; font-weight: 600; box-shadow: inset 0 -3px #1d6b41 }
+.tech-register { width: var(--tech-mid); margin: clamp(2rem,4vw,3.25rem) auto 0; container: provider-table / inline-size }
+.tech-register > .tech-note { width: auto }
+.tech-more { max-width: none; text-align: center; margin-top: .75rem }
+.tech-security { width: var(--tech-mid); column-gap: clamp(2rem,6vw,6rem); row-gap: 2.25rem }
+.tech-security h4 { font: 400 1.625rem/1.2 var(--f-serif); letter-spacing: -.02em; margin-bottom: .6rem }
+.tech-security a { color: inherit }
+.tech-fold .tech-security { width: auto; margin-top: .75rem; padding-bottom: 1.75rem }
+
+.tech-fold .tech-security { grid-template-columns: repeat(2,minmax(0,1fr)) }
+.tech-system { width: var(--tech-wide); margin: clamp(2.25rem,4.5vw,4rem) auto clamp(2.5rem,5vw,4.5rem) }
+.tech-system ol, .tech-system ul { list-style: none; padding: 0 }
+.tech-system ol { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 2.75rem }
+.tech-system ol > li { position: relative; padding: 1.5rem; border-radius: 1.25rem; background: #24282c }
+.tech-system ol > li:nth-child(3) { background: #fffdf8; color: var(--c-ink) }
+.tech-system ol > li + li::before { content: "→"; position: absolute; left: -2.15rem; top: 50%; translate: 0 -50%; font-size: 1.5rem; line-height: 1; color: var(--c-orange) }
+.tech-system h3 { font: 400 1.625rem/1.2 var(--f-serif); letter-spacing: -.02em; margin-bottom: .5rem }
+.tech-system ul li { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .2rem .6rem; align-items: center; padding: .85rem 0; border-top: 1px solid #ffffff2e }
+.tech-system ol > li:nth-child(3) li { border-color: #e3e1dc }
+.tech-system b { font-weight: 600 }
+.tech-system li span:not(.tech-chip) { grid-column: 1 / -1; font-size: .9375rem; line-height: 1.4; color: var(--c-on-dark-2) }
+.tech-system ol > li:nth-child(3) li span:not(.tech-chip) { color: var(--c-ink-2) }
+@media (max-width: 1099px) {
+  .tech-system ol { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .tech-system ol > li:nth-child(3)::before { left: 50%; top: -2.1rem; translate: -50% 0; rotate: 90deg }
+  .tech-security { grid-template-columns: repeat(2,minmax(0,1fr)) }
+}
+@media (max-width: 759px) {
+  .tech-act { padding-block: 48px }
+  #partner .tech-side { display: none }
+  .s-ink .tech-expand { color: #fff; border-color: #ffffff80 }
+  .tech-security, .tech-fold .tech-security { grid-template-columns: minmax(0,1fr) }
+  .tech-system ol { grid-template-columns: minmax(0,1fr); gap: 2.25rem }
+  .tech-system ol > li { padding: 1.1rem 1.2rem .5rem }
+  .tech-system ol > li + li::before { left: 50%; top: -1.9rem; translate: -50% 0; rotate: 90deg }
+  .tech-more a { display: inline-block; margin-inline: var(--gutter); text-wrap: balance }
+  .tech-nav div { -webkit-mask-image: linear-gradient(90deg,#0000,#000 18px calc(100% - 28px),#0000); mask-image: linear-gradient(90deg,#0000,#000 18px calc(100% - 28px),#0000) }
+}
+
+/* The visit moves along the line as you scroll. The script adds it, and leaves it out for reduced motion. */
+.tech-token { position: absolute; z-index: 2; left: 0; top: -.5rem; padding: .3rem .9rem; border-radius: 999px; background: var(--c-ink); color: #fff; font-weight: 600; font-size: .9375rem; line-height: 1.5; white-space: nowrap; transition: transform .6s cubic-bezier(.3,.7,.2,1), background-color .3s; pointer-events: none }
+.tech-token[data-step="4"] { background: #a02c14 }
+.tech-token[data-step="6"] { background: #17603f }
+.tech-map li h3 { transition: color .3s }
+.tech-map li.tech-here::before { background: var(--c-orange) }
+@media (max-width: 1099px) { .tech-token { display: none } }
+.tech-short .tech-later { display: none !important }
+.tech-expand { display: block; margin: .25rem auto 1rem; min-height: 44px; padding: .5rem 1.1rem; border: 1px solid var(--c-ink); border-radius: .6rem; background: none; color: var(--c-ink); font: var(--t-ui); font-weight: 600; cursor: pointer }
+
+/* Tables */
+.tech-table { margin-top: 1.5rem }
+:is(.tech-register,.tech-fold-in) .tech-table { margin-top: 0; font-size: 1rem }
+.tech-table tbody th { width: 26% }
+.tech-table td { color: var(--c-ink-2) }
+.tech-is td:nth-child(-n+3) { white-space: nowrap }
+.tech-status td:nth-child(2) { width: 16% }
+.tech-status tbody th { width: 36% }
+@container provider-table (max-width: 45rem) {
+  .tech-table, .tech-table tbody { display: block }
+  .tech-table tbody tr { display: grid; gap: .3rem; padding: 1.1rem 0 }
+  .tech-table tbody :is(th,td), .tech-trace td { padding: 0; border: 0; width: auto; white-space: normal }
+  .tech-table tbody th { font-size: 1.0625rem }
+  .tech-table td[data-label] { display: grid; grid-template-columns: 4.75rem minmax(0,1fr); gap: .5rem }
+  .tech-table td[data-label]::before { content: attr(data-label); font-size: .875rem }
+  .tech-table td > * { justify-self: start }
+  :is(.tech-status,.tech-trace) td[data-label] { display: block }
+  :is(.tech-status,.tech-trace) td[data-label]::before { content: none }
+  .tech-table.tech-trace :is(td,tbody th):nth-child(n) { width: auto }
+  .tech-tabs span:nth-child(-n+3) { display: none }
+  .tech-trace tbody tr { padding: 1rem }
+  .tech-trace tbody th { padding: 0; border: 0 }
+}
+@container provider-table (max-width: 15rem) { .tech-table td[data-label] { grid-template-columns: minmax(0,1fr); gap: .1rem } }
+
+@media (max-width: 1099px) {
+  .tech-map ol { grid-template-columns: minmax(0,1fr); grid-template-rows: none; padding-bottom: 2.5rem; margin-bottom: 1.25rem }
+  .tech-map ol::before { right: auto; bottom: .75rem; width: 3px; height: auto }
+  .tech-map ol::after { right: auto; left: 0; top: auto; bottom: 0 }
+  .tech-map li { grid-row: auto; grid-template-rows: none; padding: 0 0 1.75rem 2.25rem }
+  .tech-map ol dl { grid-row: auto; grid-template-rows: none; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 1.5rem }
+  .tech-along { grid-template-columns: minmax(0,1fr) }
+  .tech-along dl { grid-column: 1; grid-row: auto; margin-top: 1rem }
+  .tech-spine { grid-template-columns: minmax(0,1fr) }
+  .tech-also { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .tech-todo li { grid-template-columns: minmax(0,1fr) auto; gap: .35rem 1rem }
+  .tech-todo li > span:not(.tech-chip) { grid-row: 2; font-size: .9375rem }
+  .tech-todo .tech-chip { grid-column: 2; grid-row: 1; justify-self: end }
+  .tech-todo small { grid-column: 2; grid-row: 2; justify-self: end }
+}
+@media (max-width: 939px) {
+  .tech-app { grid-template-columns: minmax(0,1fr) }
+  .tech-side { border: 0; border-bottom: 1px solid var(--c-line); padding: .75rem; border-radius: 0 }
+  .tech-side p { display: none }
+  .tech-side ul { grid-template-columns: repeat(auto-fit,minmax(min(100%,9rem),1fr)) }
+  .provider .pr-tools > .tech-where { display: block; margin-left: auto }
+  .provider .pr-tools > div:has(+ .tech-where) { display: none }
+  .tech-split { grid-template-columns: minmax(0,1fr) }
+  .tech-flip .pr-title { order: 0 }
+  .tech-hist dl { grid-template-columns: repeat(2,minmax(0,1fr)) }
+}
+@media (max-width: 759px) {
+  .pr-stage.tech-stage:not(:has(figcaption)) { padding-bottom: 12px }
+  .tech-key { flex-direction: column; align-items: flex-start; width: max-content; max-width: 100% }
+  .tech-three, .tech-duel, .tech-also, .tech-map :is(ol,.tech-along) dl { grid-template-columns: minmax(0,1fr) }
+  .tech-three { gap: 1.25rem }
+  .tech-also { gap: 1rem }
+  .tech-map :is(ol,.tech-along) dl { gap: .5rem; margin-top: .75rem }
+  .tech-map :is(ol,.tech-along) dl div { padding: 0; display: grid; grid-template-columns: 6.25rem minmax(0,1fr); gap: .5rem; align-items: baseline }
+  .tech-spine dl { grid-template-columns: repeat(auto-fit,minmax(min(100%,7.5rem),1fr)) }
+  .tech-acts { display: none }
+  .tech-split .pr-title { text-align: center }
+  .tech-split .pr-title > * { margin-inline: auto }
+  .tech-security { row-gap: 1.5rem }
+}
+@media (max-width: 340px) { .tech-map :is(ol,.tech-along) dl div, .tech-hist dl, .tech-export dl { grid-template-columns: minmax(0,1fr); gap: .15rem } }
+@media print {
+  .tech-nav { display: none }
+  .tech-map li, .tech-duel, .tech-hist { break-inside: avoid }
+}
+
+/* On a phone, say what the picture is before showing it. */
+@media (max-width: 1099px) {
+  .provider .pr-pair figcaption { display: block; position: static; width: auto; height: auto; clip: auto; clip-path: none; overflow: visible; margin: .25rem 0 .75rem; text-align: center; white-space: normal }
+}

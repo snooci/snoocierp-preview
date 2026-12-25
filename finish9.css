@@ -1,0 +1,488 @@
+/* finish-9: high-definition product screens, device presentations and photographs.
+   Loaded after site.css on the home page and the five product pages only. site.css is unchanged. */
+.f9-shot { display: block; width: 100%; height: auto; }
+.f9-win { border-radius: 14px 14px 0 0; box-shadow: 0 0 0 1px #16181a12, 0 30px 60px -24px #22170747; }
+.f9-laptop { filter: drop-shadow(0 26px 24px #2217072e); }
+.f9-phone { width: min(86%, 360px); margin-inline: auto; filter: drop-shadow(0 28px 38px #00000047); }
+.f9-photo { margin: 0; }
+.f9-photo img { display: block; width: 100%; height: auto; border-radius: 28px; }
+
+/* A tray: the screen sits on a tinted stage and runs off its lower edge. */
+.f9-tray { border-radius: 28px; overflow: hidden; background: linear-gradient(180deg, #eee8dc, #e3dbcb); padding: clamp(28px, 4.2vw, 56px) clamp(28px, 4.2vw, 56px) 0; }
+.f9-tray picture { display: block; margin-bottom: -7%; }
+
+/* ---- home ---- */
+.v90-registration .v90-stage { overflow: visible; }
+.v90-registration .v90-shot { margin-top: 20px; }
+.v90-suite .v90-intro2 h2, .v90-suite .v90-record h2 { font-size: clamp(2.5rem, 5.2vw, 4.75rem); letter-spacing: -.04em; line-height: 1.04; }
+.v90-record { position: relative; }
+.f9-record { display: none; }
+
+@media (min-width: 768px) {
+  .v90-hero { min-height: min(80vh, 860px); display: flex; align-items: center; }
+  .v90-hero .v90-intro { padding-block: clamp(72px, 9vw, 150px); }
+  .v90-hero .v90-intro .v90-body { font-size: clamp(1.15rem, 1.5vw, 1.4rem); line-height: 1.45; }
+  .v90-suite .v90-intro2 { padding-block: clamp(72px, 8vw, 128px) clamp(8px, 2vw, 32px); text-align: center; }
+  .v90-suite .v90-intro2 p { max-width: 40ch; margin-inline: auto; font-size: clamp(1.15rem, 1.5vw, 1.35rem); }
+  .v90-suite .v90-more { display: block; padding: 0; }
+  .v90-suite .v90-panel.v90-registration,
+  .v90-suite .v90-more .v90-panel.v90-panel {
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: center; justify-items: center; text-align: center;
+    padding: clamp(72px, 8vw, 128px) var(--gutter); border-radius: 0; overflow: visible; background: var(--c-paper);
+  }
+  .v90-suite .v90-panel.v90-registration { background: var(--c-white); }
+  .v90-suite .v90-panel.v90-panel.v90-panel .v90-copy, .v90-suite .v90-panel.v90-panel.v90-panel .v90-stage { grid-column: 1; grid-row: auto; }
+  .v90-suite .v90-panel .v90-copy { max-width: 820px; }
+  .v90-suite .v90-panel .v90-copy > * { margin-inline: auto; }
+  .v90-suite .v90-panel .v90-copy .v90-link { display: flex; width: fit-content; }
+  .v90-suite .v90-panel .v90-copy h2 { font-size: clamp(2.5rem, 5.2vw, 4.75rem); line-height: 1.04; letter-spacing: -.04em; }
+  .v90-suite .v90-panel .v90-copy .v90-body { font-size: clamp(1.15rem, 1.5vw, 1.35rem); line-height: 1.45; }
+  .v90-suite .v90-panel .v90-stage { margin: 0; padding: 0; width: 100%; max-width: 1292px; }
+  .v90-suite .v90-panel.v90-registration .v90-stage { max-width: 1100px; }
+  .v90-suite .v90-more .v90-panel:not(.v90-operations) .v90-stage { padding-bottom: 0; }
+  .v90-suite .v90-more .v90-panel.v90-people, .v90-suite .v90-more .v90-panel.v90-finance { background: var(--c-stone); }
+  .v90-suite .v90-more .v90-panel.v90-people .f9-tray, .v90-suite .v90-more .v90-panel.v90-finance .f9-tray { background: linear-gradient(180deg, #e6dfd1, #d9d0bf); }
+  .v90-suite .v90-more .v90-panel.v90-operations {
+    padding-block: clamp(72px, 8vw, 128px) 0; overflow: hidden;
+    background: radial-gradient(ellipse 60% 70% at 72% 62%, #3a2a1c 0, #1b1d1f 58%, var(--c-ink) 100%);
+  }
+  .v90-suite .v90-more .v90-operations .f9-phone { width: min(70%, 400px); margin-bottom: -18%; }
+  .v90-record .s9-trail { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .f9-record { display: block; width: 100%; max-width: 1180px; height: auto; margin: clamp(24px, 3vw, 44px) auto 0; }
+  .v90-suite .v90-record { padding-block: clamp(72px, 8vw, 128px); }
+  .v90-suite .v90-record > p { font-size: clamp(1.15rem, 1.5vw, 1.35rem); }
+  .v90-suite .v90-record .v90-control { margin-bottom: 0; }
+}
+@media (min-width: 1024px) {
+  .v90-suite .v90-more .v90-panel.v90-operations { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 4vw, 72px); justify-items: start; text-align: left; }
+  .v90-suite .v90-more .v90-panel.v90-panel.v90-operations .v90-copy { grid-column: 1; grid-row: 1; }
+  .v90-suite .v90-more .v90-panel.v90-operations .v90-copy > * { margin-inline: 0; }
+  .v90-suite .v90-more .v90-panel.v90-panel.v90-operations .v90-stage { grid-column: 2; grid-row: 1; }
+  #reg-first h2, #inside, #why-home, #join { font-size: clamp(2.6rem, 4.6vw, 4.25rem); letter-spacing: -.04em; line-height: 1.05; }
+  #reg-first .wrap { max-width: 880px; text-align: center; }
+  #reg-first .t-lead { font-size: 1.35rem; line-height: 1.45; max-width: 34em; margin-inline: auto; }
+  #checker .selfcheck { max-width: 860px; background: var(--c-white); border-radius: 28px; padding: clamp(32px, 4vw, 60px); }
+  .v90-why .wrap { max-width: 1040px; }
+  .v90-why .c-voice { font-size: clamp(1.7rem, 2.7vw, 2.5rem); line-height: 1.28; max-width: none; }
+}
+@media (max-width: 767px) {
+  /* On a phone each planned tool is shown as its phone screen, large enough to read. */
+  .f9-tray { background: none; padding: 0; border-radius: 0; overflow: visible; }
+  .f9-tray picture { margin: 0; }
+  .f9-duo.f9-win { border-radius: 0; box-shadow: none; filter: drop-shadow(0 20px 26px #2217073d); }
+  .v90-suite .v90-intro2 h2 { font-size: clamp(2.3rem, 10vw, 2.75rem); }
+  .v90-more .v90-stage { height: 384px; overflow: hidden; padding-top: 16px; }
+  .v90-more .v90-stage .f9-shot { width: 116%; max-width: 350px; margin-left: 50%; translate: -50%; }
+  .v90-more .v90-operations .v90-stage .f9-phone { filter: drop-shadow(0 20px 30px #0000008c); }
+  /* Registration: the laptop is larger than the screen, so the first page can be read. */
+  .v90-registration .v90-stage { overflow: hidden; max-width: none; padding: 26px 0 30px 22px; background: var(--c-stone); border-radius: 28px; }
+  .v90-registration .f9-laptop { width: 215%; max-width: none; margin-left: -11%; }
+  .v90-registration .v90-shot { margin: 14px 22px 0 0; }
+}
+
+/* ---- photographs ---- */
+.f9-photo--mia { margin: 0 0 clamp(24px, 4vw, 48px); }
+.f9-photo--mia img { aspect-ratio: 16 / 8; object-fit: cover; object-position: 50% 42%; }
+.f9-photo--office { margin-top: clamp(20px, 3vw, 32px); }
+.f9-photo--office img { aspect-ratio: 3 / 2; object-fit: cover; }
+.f9-photo--plan { max-width: 1180px; margin: clamp(40px, 6vw, 88px) auto 0; }
+.f9-photo--plan img { aspect-ratio: 16 / 8; object-fit: cover; object-position: 50% 40%; }
+@media (max-width: 767px) {
+  .f9-photo--office { display: none; }
+  .f9-photo--mia img { aspect-ratio: 16 / 9; object-position: 46% 40%; }
+  .f9-photo--plan img { aspect-ratio: 4 / 3; }
+}
+
+/* ---- product pages ---- */
+.tool-page .s9-lead.s9-lead { display: block; text-align: center; padding-top: clamp(28px, 4vw, 56px); }
+.tool-page .s9-lead.s9-lead > div:first-child { max-width: 900px; margin-inline: auto; }
+.tool-page .s9-lead.s9-lead h1 { font-size: clamp(2.5rem, 5.4vw, 4.75rem); line-height: 1.04; letter-spacing: -.04em; text-wrap: balance; }
+.tool-page .s9-lead.s9-lead .c-eyebrow { justify-content: center; }
+.tool-page .s9-lead.s9-lead .t-lead { max-width: 38ch; margin-inline: auto; font-size: clamp(1.15rem, 1.5vw, 1.35rem); }
+.tool-page .s9-lead.s9-lead .v90-stage { max-width: 1292px; margin: clamp(24px, 3.4vw, 48px) auto 0; text-align: left; }
+.tool-page .tool-pic figure .f9-phone.f9-phone { width: min(72%, 300px); max-width: 300px; margin-inline: auto; }
+
+.f9-chapter { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; padding-block: clamp(48px, 7vw, 112px); }
+.f9-chapter-pic { border-radius: 28px; background: linear-gradient(180deg, #eee8dc, #e3dbcb); padding: clamp(24px, 4vw, 56px); display: grid; place-items: center; }
+.f9-chapter .f9-crop { width: min(100%, 380px); filter: drop-shadow(0 22px 30px #22170733); }
+.f9-chapter-copy h2 { margin: 0 0 var(--sp-4); font: 400 clamp(2rem, 3.8vw, 3.5rem)/1.06 var(--f-serif); letter-spacing: -.035em; text-wrap: balance; }
+.f9-chapter-copy p { margin: 0; font-size: clamp(1.1rem, 1.5vw, 1.35rem); line-height: 1.5; color: var(--c-ink-2); max-width: 30em; }
+@media (min-width: 900px) { .f9-chapter { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); } }
+
+/* Operations: one phone per step, on a dark stage. */
+.tool-page .s9-lead--operations.s9-lead .v90-stage {
+  background: radial-gradient(ellipse 70% 60% at 50% 30%, #3a2a1c 0, #1b1d1f 60%, var(--c-ink) 100%);
+  border-radius: 28px; padding: clamp(32px, 6vw, 96px) clamp(16px, 5vw, 88px); overflow: hidden; height: auto; aspect-ratio: auto; max-width: 1180px;
+}
+.f9-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(48px, 7vw, 112px); }
+.f9-steps li { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: center; justify-items: center; text-align: center; }
+.tool-page .s9-lead .f9-steps .f9-phone { width: min(100%, 360px); max-width: 360px; }
+.f9-step-copy h2 { margin: 0 0 10px; color: #fff; font: 400 clamp(2rem, 4vw, 3.5rem)/1.06 var(--f-serif); letter-spacing: -.035em; }
+.f9-step-copy p { margin: 0; color: #c9ccd0; font-size: clamp(1.1rem, 1.5vw, 1.35rem); line-height: 1.45; max-width: 22em; }
+.f9-cap { margin: clamp(28px, 4vw, 56px) auto 0; max-width: 60ch; text-align: center; color: #a9adb3; font-size: .875rem; line-height: 1.45; padding-inline: 6vw; }
+@media (min-width: 900px) {
+  .f9-steps li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); justify-items: center; text-align: left; }
+  .f9-steps li:nth-child(even) .f9-phone { order: 2; }
+  .f9-steps .f9-step-copy { justify-self: start; }
+  .f9-steps li:nth-child(even) .f9-step-copy { justify-self: end; text-align: right; }
+  .f9-steps li:nth-child(even) .f9-step-copy p { margin-left: auto; }
+}
+@media (max-width: 767px) {
+  .tool-page .s9-lead--operations.s9-lead .v90-stage { padding: 28px 0 20px; margin-inline: -2vw; }
+  .f9-steps { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding: 0 6vw 12px; scrollbar-width: thin; }
+  .f9-steps li { flex: 0 0 88%; scroll-snap-align: center; align-content: start; }
+  .f9-steps .f9-step-copy { order: -1; min-height: 6.5em; }
+  .tool-page .s9-lead .f9-steps .f9-phone { max-width: 340px; }
+}
+
+/* ---- Registration page: the real program leads on larger screens ---- */
+.f9-reghero { display: none; }
+@media (min-width: 768px) {
+  .tool-page .suite-head { text-align: center; padding-top: clamp(28px, 4vw, 56px); }
+  .tool-page .suite-head .c-eyebrow { justify-content: center; }
+  .tool-page .suite-head h1 { font-size: clamp(2.6rem, 5.4vw, 4.75rem); letter-spacing: -.04em; line-height: 1.04; }
+  .tool-page .v90-entry.v90-entry { display: block; text-align: center; }
+  .tool-page .v90-entry > div:first-child { max-width: 720px; margin-inline: auto; }
+  .tool-page .v90-entry .t-lead { font-size: clamp(1.15rem, 1.5vw, 1.35rem); margin-inline: auto; }
+  .f9-reghero { display: block; max-width: 1100px; margin: clamp(28px, 4vw, 56px) auto clamp(40px, 6vw, 88px); }
+  .tool-page .v90-entry .v90-example { max-width: 880px; margin-inline: auto; text-align: left; }
+}
+
+html.large-text .f9-step-copy p, html.large-text .f9-chapter-copy p { max-width: none; }
+html.large-text .f9-steps .f9-step-copy { min-height: 0; }
+@media print { .f9-win { box-shadow: none; border: 1px solid #ccc; } .f9-laptop, .f9-phone, .f9-crop { filter: none; } .f9-tray, .f9-chapter-pic { background: none; padding: 0; } }
+
+@media (min-width: 1024px) { .v90-suite .v90-more .v90-panel.v90-panel.v90-operations { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); } .v90-suite .v90-more .v90-panel.v90-operations .v90-copy h2 { font-size: clamp(2.4rem, 4.4vw, 4rem); text-wrap: balance; } }
+
+
+/* One bar, not two, once you scroll on a computer: the masthead scrolls away and the section bar stays. */
+@media (min-width: 1024px) {
+  html:has(#journey-bar) .mast { position: static; }
+  html:has(#journey-bar) .jbar { top: 0 !important; }
+}
+/* Meet Mia on a phone: the third step opens on a tap. */
+.s9-mia details.ph-fold > summary { font-weight: 600; padding: 10px 0; cursor: pointer; }
+
+/* The price check answer: the weekly figure is the headline. */
+#totals > strong { display: block; font: 400 clamp(2rem, 7vw, 3rem)/1.08 var(--f-serif); letter-spacing: -.03em; }
+
+
+/* ---- round 3 ---- */
+.f9-tray--phone { background: none; padding: 0; border-radius: 0; overflow: visible; }
+.f9-tray--phone picture { margin: 0; }
+@media (min-width: 768px) {
+  .v90-hero .v90-intro h1 { font-size: clamp(3rem, 5.6vw, 5.5rem); }
+  .tool-page .s9-lead .f9-steps .f9-phone { width: min(100%, 420px); max-width: 420px; }
+  .f9-step-copy h2 { font-size: clamp(2.2rem, 5vw, 4.5rem); }
+}
+@media (min-width: 1024px) {
+  /* People: a close-up beside the line, so the chapters don't all look alike. */
+  .v90-suite .v90-more .v90-panel.v90-panel.v90-people { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 4vw, 72px); text-align: left; justify-items: start; }
+  .v90-suite .v90-panel.v90-panel.v90-panel.v90-people .v90-copy { grid-column: 1; grid-row: 1; }
+  .v90-suite .v90-panel.v90-people .v90-copy > * { margin-inline: 0; }
+  .v90-suite .v90-panel.v90-panel.v90-panel.v90-people .v90-stage { grid-column: 2; grid-row: 1; }
+  .f9-tray--closeup { padding: clamp(32px, 5vw, 72px); display: grid; place-items: center; }
+  .f9-tray--closeup picture { margin: 0; }
+  .f9-tray--closeup .f9-duo { width: 400px; max-width: 100%; border-radius: 0; box-shadow: none; filter: drop-shadow(0 22px 30px #22170733); }
+}
+@media (max-width: 767px) {
+  /* Phone: the screen itself in a tile, at a size you can read. */
+  .f9-tray, .f9-tray.f9-tray--phone { background: #fff; padding: 0; border-radius: 22px 22px 0 0; overflow: hidden; box-shadow: 0 0 0 1px #16181a14; }
+  .f9-tray picture { margin: 0; }
+  .f9-tray .f9-shot.f9-shot { width: 100%; max-width: none; margin: 0; translate: none; filter: none; border-radius: 0; box-shadow: none; }
+  .v90-suite .v90-more .v90-panel.v90-panel { flex: 0 0 88%; max-width: 400px; padding: 22px 0 0; }
+  .v90-suite .v90-more .v90-panel .v90-copy { padding-inline: 18px; min-height: 12.5rem; }
+  .v90-suite .v90-more .v90-stage.v90-stage { height: 470px; padding: 0 12px; margin-top: auto; overflow: hidden; max-width: none; }
+  .v90-more .v90-operations .f9-tray { box-shadow: 0 0 0 1px #ffffff26; }
+  .v90-hero .v90-intro h1 { font-size: clamp(2.5rem, 11.2vw, 3.3rem); }
+  .v90-hero .v90-intro .btn, .v90-hero .v90-intro a.v90-link { display: flex; justify-content: center; align-items: center; width: 100%; box-sizing: border-box; }
+  .v90-hero .v90-intro a.v90-link { min-height: 52px; margin-top: 10px; border: 1.5px solid var(--c-ink); border-radius: 8px; font-weight: 600; font-size: 1rem; }
+  /* Registration: a close crop of the real program, so its first page can be read. */
+  .v90-registration .v90-stage { overflow: visible; padding: 0; background: none; border-radius: 0; }
+  .f9-lapcrop { overflow: hidden; height: 92vw; max-height: 420px; padding-top: 22px; background: var(--c-stone); border-radius: 28px; }
+  .v90-registration .f9-laptop, .f9-reghero .f9-laptop { width: 271vw; max-width: none; margin-left: -33vw; filter: none; }
+  .v90-registration .v90-shot, .f9-reghero .v90-shot { margin: 12px 0 0; }
+  .f9-reghero { display: block; margin: 20px 0 28px; }
+  /* Operations page: each step in full, one under another. */
+  .tool-page .s9-lead--operations.s9-lead .v90-stage { padding: 40px 0 28px; margin-inline: -2vw; }
+  .f9-steps { display: grid; gap: 48px; overflow: visible; padding: 0; scroll-snap-type: none; }
+  .f9-steps li { display: block; flex: none; }
+  .f9-steps .f9-step-copy { min-height: 0; padding-inline: 7vw; text-align: left; }
+  .f9-steps .f9-tray--phone { margin: 20px 5vw 0; height: 470px; border-radius: 22px; box-shadow: 0 0 0 1px #ffffff26; }
+}
+@media (max-width: 767px) {
+  .f9-lapcrop { padding-top: 0; }
+  .v90-registration .f9-laptop, .f9-reghero .f9-laptop { margin-left: -27vw; margin-top: -4.1vw; }
+  .f9-steps li { display: flex; flex-direction: column; }
+  .f9-steps .f9-step-copy { order: -1; }
+}
+
+/* True size: on a wide screen the application window is shown at 1,180 px, pixel for pixel. */
+@media (min-width: 1024px) {
+  .v90-suite .v90-more .v90-panel.v90-panel:not(.v90-operations):not(.v90-people) { padding-inline: max(24px, (100vw - 1292px) / 2); }
+  .tool-page .s9-lead.s9-lead:not(.s9-lead--operations) { max-width: none; padding-inline: max(24px, (100vw - 1292px) / 2); }
+}
+
+/* ---- Mia's Tuesday: the Visit App design as real HTML you can use ---- */
+.d9 { width: min(100%, 384px); margin-inline: auto; text-align: left; }
+.d9:not(.is-live) .d9-app, .d9.is-live .d9-fallback { display: none; }
+.d9:not(.is-live) + .d9-hint { display: none; }
+.d9-app {
+  display: flex; flex-direction: column; min-height: 690px; overflow: hidden;
+  background: #fbfaf7; color: #16181a; font: 400 1rem/1.4 var(--f-sans);
+  border: 11px solid #0a0a0b; border-radius: 52px; box-shadow: 0 0 0 2px #8f8d88, 0 0 0 3px #e9e6e0, 0 36px 60px -24px #000000b3;
+}
+.d9-bar { display: flex; justify-content: space-between; gap: 12px; padding: 16px 24px 4px; font-size: .875rem; font-weight: 600; }
+.d9-bar span + span { font-weight: 500; color: #4a4f55; }
+.d9-s { flex: 1; display: flex; flex-direction: column; padding: 8px 18px 20px; }
+.d9-s[hidden] { display: none; }
+.d9 h3 { margin: 6px 0 2px; font: 400 1.95rem/1.1 var(--f-serif); letter-spacing: -.03em; color: #16181a; }
+.d9 h3:focus { outline: none; }
+.d9 h3:focus-visible { outline: 3px solid #16181a; outline-offset: 4px; border-radius: 4px; }
+.d9-sub { margin: 0 0 14px; color: #4a4f55; font-size: .95rem; }
+.d9-warn, .d9-ok, .d9-note { border-radius: 16px; padding: 14px 16px; margin: 0 0 12px; font-size: .95rem; }
+.d9-warn { background: #fdecd2; border: 1px solid #f2b866; color: #5e3300; }
+.d9-ok { background: #e3f1ea; color: #0f4a34; }
+.d9-note { background: #fff; border: 1px solid #e6e2d9; color: #16181a; font-size: 1rem; }
+.d9-warn b, .d9-ok b, .d9-note b { display: block; font-size: 1.08rem; margin-bottom: 2px; }
+.d9-warn b { color: #4a2800; }
+.d9-note small { display: block; margin-top: 10px; padding: 8px 10px; border-radius: 10px; background: #f3f0e9; font-size: .875rem; font-weight: 500; }
+.d9-v { display: grid; grid-template-columns: 4.4em minmax(0, 1fr) auto; gap: 10px; align-items: center; margin: 0 0 8px; padding: 12px 14px; background: #fff; border: 1px solid #e6e2d9; border-radius: 16px; font-size: .95rem; }
+.d9-v.is-clash { border-color: #f2b866; box-shadow: inset 4px 0 0 #e8a43a; }
+.d9-v b { display: block; font-weight: 600; }
+.d9-v small { display: block; color: #4a4f55; font-size: .85rem; }
+.d9-v code, .d9-v em { font: 600 .72rem/1 var(--f-sans); font-style: normal; padding: 5px 8px; border-radius: 20px; background: #f3f0e9; color: #4a4f55; white-space: nowrap; }
+.d9-v em { background: #e3f1ea; color: #1d6b4d; }
+.d9-list { list-style: none; margin: 0 0 12px; padding: 0; background: #fff; border: 1px solid #e6e2d9; border-radius: 16px; }
+.d9-list li { display: flex; justify-content: space-between; gap: 12px; margin: 0; padding: 11px 14px; border-bottom: 1px solid #f0ece3; font-size: .95rem; font-weight: 500; }
+.d9-list li:last-child { border-bottom: 0; }
+.d9-list span { color: #4a4f55; font-weight: 400; text-align: right; }
+.d9-fine { margin: 0 0 12px; color: #4a4f55; font-size: .85rem; text-align: center; }
+.d9-btn {
+  appearance: none; display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; min-height: 54px; margin: auto 0 0; padding: 8px 18px;
+  border: 0; border-radius: 14px; background: #ff6800; color: #1b0d00; font: 600 1.05rem/1.2 var(--f-sans); text-decoration: none; cursor: pointer;
+}
+.d9-btn + .d9-btn { margin-top: 8px; }
+.d9-btn.is-dark { background: #16181a; color: #fff; }
+.d9-btn.is-brown { background: #4a2800; color: #fff; margin-top: 12px; min-height: 48px; }
+.d9-btn.is-quiet { background: none; color: #16181a; border: 1px solid #c9c3b6; }
+.d9-btn:hover { filter: brightness(1.06); }
+.d9-btn:focus-visible { outline: 3px solid #16181a; outline-offset: 3px; }
+.d9-btn.is-dark:focus-visible { outline-color: #ff6800; }
+.d9-say { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.d9-hint { margin: 18px auto 0; text-align: center; font-size: .95rem; color: #c9ccd0; }
+.f9-try { margin-bottom: clamp(56px, 8vw, 120px); text-align: center; }
+.f9-try h2, .f9-steps-h { margin: 0 0 clamp(20px, 3vw, 40px); color: #fff; text-align: center; font: 400 clamp(2rem, 4.6vw, 4rem)/1.06 var(--f-serif); letter-spacing: -.035em; }
+.f9-steps-h { margin-bottom: clamp(40px, 6vw, 96px); }
+@media (min-width: 768px) {
+  .v90-suite .v90-more .v90-operations .d9 { margin-bottom: clamp(48px, 6vw, 96px); }
+  .v90-suite .v90-more .v90-operations .d9-fallback .f9-phone { margin-bottom: 0; width: 100%; }
+}
+@media (max-width: 767px) {
+  /* In the home page's swipe cards there isn't room to use it, so the picture stays; the Operations page has it in full. */
+  .v90-suite .d9.is-live .d9-app, .v90-suite .d9-hint { display: none; }
+  .v90-suite .d9.is-live .d9-fallback { display: block; }
+  .v90-suite .d9 { width: 100%; }
+  .d9-app { border-width: 0; border-radius: 22px; box-shadow: 0 0 0 1px #ffffff33; min-height: 620px; }
+  .f9-try { padding-inline: 5vw; }
+  .f9-steps-h { padding-inline: 6vw; }
+}
+html.large-text .d9 { width: 100%; }
+html.large-text .d9-v { grid-template-columns: minmax(0, 1fr); }
+@media print { .d9-app { border: 1px solid #999; box-shadow: none; } }
+@media (max-width: 767px) {
+  /* On a phone the walk-through replaces the five pictures of the same steps (they stay when JavaScript is off). */
+  .f9-try:has(.d9.is-live) ~ .f9-steps-h, .f9-try:has(.d9.is-live) ~ .f9-steps { display: none; }
+  .f9-try:has(.d9.is-live) { margin-bottom: 8px; }
+}
+
+/* Keeps the hidden status line inside its card, so it can't widen the page. */
+.d9 { position: relative; }
+
+
+/* ---- product pages: the next state of the same record ---- */
+.f9-next { padding: clamp(56px, 8vw, 128px) max(6vw, (100vw - 1292px) / 2) clamp(40px, 6vw, 96px); text-align: center; }
+.f9-next-copy { max-width: 860px; margin-inline: auto; }
+.f9-next-copy h2 { margin: 0 0 var(--sp-4); font: 400 clamp(2.1rem, 4.6vw, 4rem)/1.05 var(--f-serif); letter-spacing: -.04em; text-wrap: balance; }
+.f9-next-copy p { margin: 0 auto; max-width: 34em; font-size: clamp(1.1rem, 1.5vw, 1.35rem); line-height: 1.45; color: var(--c-ink-2); }
+.f9-next .v90-stage { max-width: 1292px; margin: clamp(24px, 3.4vw, 48px) auto 0; text-align: left; }
+@media (max-width: 767px) {
+  .f9-next .f9-tray, .tool-page .s9-lead .f9-tray:not(.f9-tray--phone) { height: 470px; border-radius: 22px; }
+}
+
+/* ---- round 4 ---- */
+/* Operations page: one telling. The live phone, with the steps beside it. The still pictures stay only without JavaScript. */
+.f9-try:has(.d9.is-live) ~ .f9-steps-h, .f9-try:has(.d9.is-live) ~ .f9-steps { display: none; }
+.f9-try:has(.d9.is-live) { margin-bottom: 0; }
+.d9-steps { list-style: none; counter-reset: d9; margin: 0; padding: 0; display: grid; gap: 4px; text-align: left; }
+.d9-steps li { counter-increment: d9; position: relative; margin: 0; padding: 12px 12px 12px 52px; border-radius: 14px; color: #9a9fa6; font-size: clamp(1rem, 1.3vw, 1.2rem); line-height: 1.4; }
+.d9-steps li::before { content: counter(d9); position: absolute; left: 12px; top: 12px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: .85rem; font-weight: 600; background: #2a2d31; color: #c9ccd0; }
+.d9-steps b { display: block; color: #d7dadd; font: 400 clamp(1.2rem, 1.9vw, 1.6rem)/1.15 var(--f-serif); letter-spacing: -.02em; }
+.d9:not(.is-live) ~ * .d9-steps li, .f9-try:not([data-at]) .d9-steps li { color: #c9ccd0; }
+[data-at="clash"] [data-step="clash"], [data-at="choice"] [data-step="choice"], [data-at="asked"] [data-step="asked"], [data-at="sorted"] [data-step="sorted"],
+[data-at="ready"] [data-step="ready"], [data-at="note"] [data-step="note"], [data-at="locked"] [data-step="locked"] { background: #ffffff12; color: #e6e8ea; }
+[data-at="clash"] [data-step="clash"] b, [data-at="choice"] [data-step="choice"] b, [data-at="asked"] [data-step="asked"] b, [data-at="sorted"] [data-step="sorted"] b,
+[data-at="ready"] [data-step="ready"] b, [data-at="note"] [data-step="note"] b, [data-at="locked"] [data-step="locked"] b { color: #fff; }
+[data-at="clash"] [data-step="clash"]::before, [data-at="choice"] [data-step="choice"]::before, [data-at="asked"] [data-step="asked"]::before, [data-at="sorted"] [data-step="sorted"]::before,
+[data-at="ready"] [data-step="ready"]::before, [data-at="note"] [data-step="note"]::before, [data-at="locked"] [data-step="locked"]::before { background: #ff6800; color: #1b0d00; }
+.f9-try-copy h2 { text-align: left; }
+@media (min-width: 900px) {
+  .f9-try { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 88px); align-items: center; text-align: left; }
+  .f9-try .d9 { width: min(100%, 420px); }
+}
+@media (max-width: 899px) { .f9-try-copy h2 { text-align: center; } .d9-steps { margin-bottom: 28px; } }
+/* Product pages: the first screen at true size, as on the home page. */
+@media (min-width: 1024px) { .tool-page .s9-lead.s9-lead:not(.s9-lead--operations) { width: auto; } }
+/* Home: the suite title steps back so each chapter's line leads; the shared-record cards go (the screens show it). */
+.v90-suite .v90-intro2 h2 { font-size: clamp(2rem, 3.4vw, 3rem); }
+.v90-record .s9-trail { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.v90-suite .f9-record { display: none; }
+@media (max-width: 767px) {
+  /* Phone home page: the walk-through works inside its card. */
+  .v90-suite .v90-more .v90-stage.v90-stage { height: 520px; padding: 0; }
+  .v90-suite .d9.is-live .d9-fallback { display: none; }
+  .v90-suite .d9.is-live .d9-app { display: flex; min-height: 0; height: 520px; border-radius: 22px 22px 0 0; }
+  .v90-suite .d9-app .d9-s { padding: 4px 14px 14px; }
+  .v90-suite .d9-app h3 { font-size: 1.6rem; }
+  .v90-suite .d9-app .d9-sub { margin-bottom: 8px; }
+  .v90-suite .d9-app .d9-v { padding: 8px 12px; margin-bottom: 6px; }
+  .v90-suite .d9-app .d9-warn, .v90-suite .d9-app .d9-ok, .v90-suite .d9-app .d9-note { padding: 10px 12px; margin-bottom: 8px; }
+  .v90-suite .d9-app .d9-list li { padding: 8px 12px; }
+  .v90-suite .d9-app .d9-btn { min-height: 48px; }
+  .f9-try { padding-inline: 5vw; }
+}
+html.large-text .v90-suite .v90-more .v90-stage.v90-stage, html.large-text .v90-suite .d9.is-live .d9-app { height: auto; }
+
+/* ---- round 5 ---- */
+/* Founder: his line about sitting down with someone, beside that moment. */
+.f9-photo--why img { aspect-ratio: 4 / 3; object-fit: cover; }
+@media (min-width: 900px) {
+  .v90-why .wrap.wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: clamp(32px, 5vw, 80px); align-items: center; max-width: 1180px; }
+  .v90-why .f9-photo--why { grid-column: 1; grid-row: 1 / span 5; }
+  .v90-why .wrap > :not(.f9-photo--why) { grid-column: 2; }
+}
+@media (max-width: 899px) {
+  .f9-photo--why { margin-bottom: 24px; }
+  .f9-photo--why img { aspect-ratio: 16 / 9; object-position: 50% 30%; }
+}
+/* Phone home page: the four planned tools one under another, nothing hidden behind a swipe. */
+@media (max-width: 767px) {
+  .v90-suite .v90-more { display: block; overflow: visible; padding: 0; scroll-snap-type: none; }
+  .v90-suite .v90-more .v90-panel.v90-panel { display: block; flex: none; max-width: none; border-radius: 0; padding: 44px 6vw 0; scroll-snap-align: none; }
+  .v90-suite .v90-more .v90-panel.v90-compliance, .v90-suite .v90-more .v90-panel.v90-finance { background: var(--c-paper); }
+  .v90-suite .v90-more .v90-panel .v90-copy { padding-inline: 0; min-height: 0; }
+  .v90-suite .v90-more .v90-copy h2 { font-size: clamp(2.1rem, 9.6vw, 2.5rem); line-height: 1.06; }
+  .v90-suite .v90-more .v90-stage.v90-stage { height: 344px; margin-top: 24px; padding: 0; }
+  .v90-suite .v90-more .v90-operations .v90-stage.v90-stage { height: auto; overflow: visible; padding-bottom: 44px; }
+  .v90-suite .d9.is-live .d9-app { height: auto; min-height: 590px; border-radius: 22px; }
+  .v90-suite .v90-dots { display: none !important; }
+}
+/* Product pages, lower half: statements you can read at a glance instead of a ruled list. */
+.tool-page .future-band .tool-list { display: none; }
+.tool-page .tool-pic img:not(.f9-shot) { max-height: 520px; width: auto; max-width: 100%; object-fit: cover; object-position: top; }
+@media (min-width: 900px) {
+  .tool-page .future-band .qtool:not(:has(.tool-pic)) { display: block; max-width: 980px; margin-inline: auto; }
+  .tool-page .future-band .qtool:not(:has(.tool-pic)) h2.job { text-align: center; }
+  .tool-page .future-band h2.job { font-size: clamp(2rem, 4vw, 3.25rem); letter-spacing: -.035em; line-height: 1.06; }
+  .tool-page .future-band .qtool .bul { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; padding: 0; list-style: none; }
+  .tool-page .future-band .qtool .bul li { margin: 0; padding: 24px 26px; border: 0; border-radius: 28px; background: var(--c-stone); font-size: 1.15rem; line-height: 1.4; }
+  .tool-page .future-band .qtool .bul li::before { content: none; }
+  .tool-page .future-band .tool-io { border: 0; border-radius: 28px; background: var(--c-stone); padding: 8px 28px; }
+  .tool-page .future-band .tool-io > div:last-child { border-bottom: 0; }
+}
+/* Registration page: cards size to their own content on a phone. */
+.tool-page .hw-strip { align-items: start; }
+
+/* Mia's photographs (one consistent Mia, generated by Codex): framing. */
+.f9-photo--mia img { object-position: 60% 35%; }
+.f9-photo--plan img { object-position: 50% 18%; }
+
+
+/* ---- round 6, from the fourth independent review ---- */
+/* Mia is introduced where the page asks you to follow her. */
+.f9-mia { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 22px auto 0; max-width: 34em; text-align: left; font-size: 1rem; line-height: 1.4; }
+.f9-mia b { display: block; font-weight: 600; color: var(--c-ink); }
+.f9-mia-pic { flex: none; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 38% 22%; }
+/* Home: things that sat left of centre under centred headlines. */
+@media (min-width: 768px) {
+  .v90-suite .v90-intro2 h2 { margin-inline: auto; }
+  .v90-suite .v90-panel.v90-registration .v90-shot { margin-inline: auto; text-align: center; }
+  .tool-page .s9-lead.s9-lead .v90-status { margin-inline: auto; text-align: center; }
+}
+/* One headline scale: the Operations chapter matches the others. */
+@media (min-width: 1024px) {
+  .v90-suite .v90-more .v90-panel.v90-panel.v90-operations { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .v90-suite .v90-more .v90-panel.v90-operations .v90-copy h2 { font-size: clamp(2.5rem, 5.2vw, 4.75rem); }
+  .v90-suite .v90-more .v90-panel.v90-panel.v90-people { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; padding-inline: max(24px, (100vw - 1292px) / 2); }
+  .v90-suite .v90-panel.v90-panel.v90-panel.v90-people .v90-copy, .v90-suite .v90-panel.v90-panel.v90-panel.v90-people .v90-stage { grid-column: 1; grid-row: auto; }
+  .v90-suite .v90-panel.v90-people .v90-copy > * { margin-inline: auto; }
+}
+@media (max-width: 899px) {
+  /* Operations page on a phone: the phone comes straight after the headline; the step line under it keeps count. */
+  .f9-try:has(.d9.is-live) .d9-steps { display: none; }
+}
+@media (max-width: 767px) {
+  .v90-suite .d9.is-live + .d9-hint { display: block; padding-bottom: 8px; }
+  .v90-suite .v90-more .v90-operations .v90-stage.v90-stage { padding-bottom: 28px; }
+  /* Stills end softly instead of on a half row. */
+  .v90-suite .v90-more .v90-panel:not(.v90-operations) .v90-stage.v90-stage { height: 430px; }
+  .v90-suite .v90-more .v90-panel:not(.v90-operations) .f9-tray { position: relative; height: 100%; }
+  .v90-suite .v90-more .v90-panel:not(.v90-operations) .f9-tray::after { content: ""; position: absolute; inset: auto 0 0 0; height: 64px; background: linear-gradient(#ffffff00, #fbfaf7); pointer-events: none; }
+  .f9-mia { text-align: left; justify-content: flex-start; }
+}
+
+.f9-mia-pic { object-position: 50% 50%; }
+
+
+/* ---- round 7: Registration below its hero, and how each product page ends ---- */
+/* One scale for the headings of the lower chapters. */
+.tool-page #registration h2.t-h2, .tool-page .hw-head h2, .tool-page .ab h2, .tool-page #road-h, .tool-page .s9-after h2 {
+  font: 400 clamp(2rem, 4vw, 3.5rem)/1.06 var(--f-serif); letter-spacing: -.035em; text-wrap: balance;
+}
+/* "What changes when you say yes?": the answer, then the documents it adds, side by side on a tray. */
+@media (min-width: 900px) {
+  .tool-page .v90-entry .v90-example.v90-example { max-width: 1180px; padding: 0; border: 0; background: none; box-shadow: none; text-align: center; }
+  .tool-page .v90-example h2 { margin: 0 0 clamp(20px, 3vw, 40px); font: 400 clamp(2rem, 4vw, 3.5rem)/1.06 var(--f-serif); letter-spacing: -.035em; text-wrap: balance; }
+  .tool-page .v90-example .ex-pair { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: clamp(16px, 2.4vw, 36px); padding: clamp(28px, 4.2vw, 56px); border-radius: 28px; background: linear-gradient(180deg, #eee8dc, #e3dbcb); text-align: left; }
+  .tool-page .v90-example .ex-pair img { display: block; width: 100%; height: auto; margin: 0; border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px #16181a12, 0 20px 40px -20px #22170740; }
+  .tool-page .v90-example .ex-pair span { max-width: 8em; margin: 0; text-align: center; color: var(--c-ink); font: 400 clamp(1.2rem, 1.8vw, 1.6rem)/1.15 var(--f-serif); letter-spacing: -.02em; }
+  .tool-page .v90-example figcaption { max-width: 62ch; margin: 20px auto 0; text-align: center; }
+  /* What you'll work through: statements and one quiet panel, as on the other four tools. */
+  .tool-page #registration .toolrest .bul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 20px 0; padding: 0; list-style: none; }
+  .tool-page #registration .toolrest .bul li { margin: 0; padding: 20px 22px; border: 0; border-radius: 24px; background: var(--c-stone); font-size: 1.05rem; line-height: 1.4; }
+  .tool-page #registration .toolrest .bul li::before { content: none; }
+  .tool-page #registration .toolrest .tool-io { border: 0; border-radius: 24px; background: var(--c-stone); padding: 8px 22px; }
+  .tool-page #registration .toolrest .tool-io > div:last-child { border-bottom: 0; }
+  .tool-page .hw-head { max-width: none; text-align: center; }
+  .tool-page .hw-head p { max-width: 42ch; margin-inline: auto; font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.45; }
+}
+/* The second example sits in its own tile, so it reads as an example and not as the page's main thread. */
+.tool-page .ycase .pcase { border: 0; border-radius: 28px; background: var(--c-stone); padding: 4px clamp(16px, 2vw, 26px) clamp(16px, 2vw, 24px); }
+/* How we help, and the standards note: tiles, no outlines. */
+.tool-page .hw-panel { border: 0; border-radius: 28px; background: var(--c-stone); }
+.tool-page .hw-panel .hw-fig { background: var(--c-white); border-radius: 16px; }
+.tool-page .ab { border: 0; border-radius: 28px; background: var(--c-stone); }
+/* How a product page ends: one line, one button, then a quiet row to the neighbouring tools. */
+.tool-page .s9-after { border-top: 0; text-align: center; padding-block: clamp(64px, 8vw, 120px) clamp(28px, 4vw, 48px); }
+.tool-page .s9-after h2 { margin: 0 0 12px; }
+.tool-page .s9-after > p { max-width: 36ch; margin-inline: auto; font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.45; }
+.tool-page .s9-after > p:last-child { display: flex; flex-direction: column; align-items: center; gap: 14px; max-width: none; margin-top: 24px; }
+.tool-page .tool-next { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px 16px; padding-block: 20px; border-top: 1px solid var(--c-line); font-size: .95rem; }
+.tool-page .tool-next .tn-prev { justify-self: start; }
+.tool-page .tool-next .tn-all { justify-self: center; }
+.tool-page .tool-next .tn-next { justify-self: end; text-align: right; }
+@media (max-width: 767px) {
+  .tool-page .tool-next { grid-template-columns: 1fr 1fr; }
+  .tool-page .tool-next .tn-all { grid-column: 1 / -1; grid-row: 2; }
+  .tool-page .tool-next > span:empty { display: none; }
+  .tool-page .tool-next > span:empty ~ .tn-next { grid-column: 1 / -1; grid-row: 1; justify-self: center; text-align: center; }
+}
+
+
+.c-footer .rr-columns a:not(.brand), .rr-footer a:not(.brand) { min-height: 44px; }
+.d9-v code, .d9-v em { font-size: .75rem; }
+
+/* Round 12. Without JavaScript the enquiry can't be sent, so don't show a button that does nothing. */
+@media (scripting: none) { form[method="post"] button[type="submit"][disabled] { display: none; } }
+.f9-nojs { margin-top: var(--sp-4); }
+.f9-nojs .action { display: flex; margin-top: var(--sp-3); }
